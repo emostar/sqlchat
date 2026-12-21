@@ -84,7 +84,7 @@
     "eslint-config-prettier": "^8.8.0",
     "eslint-plugin-prettier": "^4.2.1",
     "mssql": "^9.1.1",
-    "mysql2": "^3.2.0",
+    "mysql2": "^3.25.0",
     "pg": "^8.10.0",
     "postcss": "^8.4.20",
     "prettier": "^2.8.8",
